@@ -95,6 +95,7 @@ export {
   createRpcDenylistWriter,
   runCli,
   ProviderResultCache,
+  type ProviderResultCacheOptions,
   DenylistWriter,
   AuditLogEntry,
   AuditLogger,
